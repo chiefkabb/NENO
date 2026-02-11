@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>North End Neighborhood Organization (NENO)</title>
+
+  <link rel="icon" href="assest/images/NNO.jpg">
+  <link rel="stylesheet" href="assest/css/style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  referrerpolicy="no-referrer">
+
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+ <!-- Utility bar -->
+  <div class="utility">
+    <div class="container">
+      <div class="row">
+        <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+          
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+         <a href="#news" class="pill">News</a>
+          <a href="#events" class="pill">Events</a>
+          <a href="#resources" class="pill">Resources</a>
+          <a class="btn gold" href="#donate">Donate</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="#top" aria-label="Home">
+          <!-- YOUR LOGO EMBEDDED (replace if you want a PNG/SVG later) -->
+          <img
+            src="assest/images/NNO.jpg"
+            alt="North End Neighborhood Organization logo"
+          />
+          <div class="brandText">
+            <div class="name"></div>
+            <div class="tag"></div>
+          </div>
+        </a>
+
+        <!-- Desktop nav -->
+        <nav class="desktopNav" aria-label="Primary">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#get-involved">Get Involved</a></li>
+            <li><a href="#events">Committees</a></li>
+            <li><a href="#news">Our Board</a></li>
+            <li><a href="#resources">Photos</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="actions">
+          <a class="btn primary desktopNav" href="#get-involved">Get Involved</a>
+
+          <!-- Mobile hamburger -->
+          <button class="iconBtn mobileOnly" id="openMenu" aria-haspopup="dialog" aria-controls="drawer" aria-expanded="false">
+            <span class="sr-only">Open menu</span>
+            <div class="hamburger" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Overlay + Drawer -->
+  <div class="overlay" id="overlay" tabindex="-1" aria-hidden="true"></div>
+
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Site menu">
+    <div class="drawerHead">
+      <b>Menu</b>
+      <button class="iconBtn" id="closeMenu" aria-label="Close menu">✕</button>
+    </div>
+    <div class="drawerBody">
+      <a href="#about">About <span>›</span></a>
+      <a href="#get-involved">Get Involved <span>›</span></a>
+      <a href="#events">Events <span>›</span></a>
+      <a href="#news">News <span>›</span></a>
+      <a href="#resources">Resources <span>›</span></a>
+      <a href="#contact">Contact <span>›</span></a>
+      <a href="#donate">Donate <span>›</span></a>
+    </div>
+    <div class="drawerCtas">
+      <a class="btn primary" href="#events">View Events</a>
+      <a class="btn gold" href="#donate">Donate</a>
+      <a class="btn outline" href="mailto:ed@nenostpaul.org">Email NENO</a>
+    </div>
+  </aside>
+
+  <!-- Hero -->
+  <main id="top" class="hero">
+    <div class="container">
+      <div class="wrap">
+        <div class="heroCard">
+          <div class="kicker"><span class="dot"></span> North End Community Hub</div>
+          <h1>Building a stronger, more connected North End.</h1>
+          <p class="lead">
+            Events, neighborhood advocacy, local resources, and ways to support North End residents and businesses.
+          </p>
+
+          <div class="heroCtas">
+            <a class="btn primary" href="#events">View Events</a>
+            <a class="btn outline" href="#news">Latest Updates</a>
+           
+          </div>
+
+          <div class="miniRow" aria-label="Quick facts">
+            <div class="mini"><b>Volunteer</b><span>Marydale Festival + year-round support</span></div>
+            <div class="mini"><b>Newsletter</b><span>Monthly updates & opportunities</span></div>
+            <div class="mini"><b>Resources</b><span>Business, housing, and community help</span></div>
+          </div>
+        </div>
+
+        <aside class="heroSide" id="events" aria-label="Upcoming events">
+          <div class="sideTitle">Upcoming events</div>
+
+          <div class="event">
+            <div class="dateBox">FEB<small>17</small></div>
+            <div><b>Community Connections</b><p>6:00 PM • North End location</p></div>
+          </div>
+          <div class="event">
+            <div class="dateBox">FEB<small>23</small></div>
+            <div><b>Land Use / Housing Meeting</b><p>6:30 PM • Hybrid</p></div>
+          </div>
+          <div class="event">
+            <div class="dateBox">MAR<small>02</small></div>
+            <div><b>NENO Board Meeting</b><p>6:30 PM • Public welcome</p></div>
+          </div>
+
+          <div class="sideCta">
+            <a class="btn primary" href="#contact">RSVP / Ask a Question</a>
+            <a class="btn outline" href="#events">All events</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- Quick links -->
+  <section id="get-involved">
+    <div class="container">
+      <div class="sectionTitle">
+        <h2>Quick links</h2>
+        <p></p>
+      </div>
+
+      <div class="grid4">
+        <a class="card" href="#">
+          <div class="icon">🧑‍🤝‍🧑</div>
+          <h3>Get Involved</h3>
+          <p>Volunteer, attend meetings, and join neighborhood initiatives.</p>
+        </a>
+        <a class="card" href="#">
+          <div class="icon">📅</div>
+          <h3>Event Calendar</h3>
+          <p>Workshops, festivals, meetings, and community gatherings.</p>
+        </a>
+        <a class="card" href="#">
+          <div class="icon">🏪</div>
+          <h3>Support Businesses</h3>
+          <p>Spotlights, directories, and ways to shop local.</p>
+        </a>
+        <a class="card" href="#resources">
+          <div class="icon">📄</div>
+          <h3>Resources</h3>
+          <p>Housing, mutual aid, business help, and community services.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- News + sidebar -->
+  <section id="news">
+    <div class="container">
+      <div class="sectionTitle">
+        <h2>News & updates</h2>
+        <p></p>
+      </div>
+
+      <div class="twoCol">
+        <div class="panel">
+          <div class="panelHead">
+            <b>Latest updates</b>
+            <a class="btn outline" href="#">View all</a>
+          </div>
+          <div class="panelBody">
+            <ul class="list">
+              <li><a href="#"><div class="title">February Newsletter</div><div class="meta">Highlights, events, volunteer opportunities</div></a></li>
+              <li><a href="#"><div class="title">Marydale Festival: Volunteer sign-up</div><div class="meta">Roles, schedule, training info</div></a></li>
+              <li><a href="#"><div class="title">Know Your Rights: Business owners</div><div class="meta">Practical info session + RSVP</div></a></li>
+              <li><a href="#"><div class="title">Dining in the North End (new)</div><div class="meta">Explore neighborhood restaurants & delis</div></a></li>
+            </ul>
+          </div>
+        </div>
+
+        <aside class="panel" aria-label="Announcements">
+          <div class="panelHead">
+            <b>Announcements</b>
+            <a class="btn outline" href="#contact">Contact</a>
+          </div>
+          <div class="panelBody">
+            <ul class="list">
+              <li><a href="#"><div class="title">Community survey is open</div><div class="meta">Tell us what you want to see this year</div></a></li>
+              <li><a href="#"><div class="title">Newsletter sign-up</div><div class="meta">Get updates once per month</div></a></li>
+              <li><a href="#donate"><div class="title">Support NENO</div><div class="meta">Donations help run events and programs</div></a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spotlight -->
+  <section id="about">
+    <div class="container">
+      <div class="sectionTitle">
+        <h2>Community spotlight</h2>
+        <p></p>
+      </div>
+
+      <div class="panel spotlight">
+        <div class="spotImg" role="img" aria-label="Spotlight image"></div>
+        <div class="spotBody">
+          <h3>Marydale Festival & Neighborhood Pride</h3>
+          <p>
+            Celebrate the North End with local vendors, food, music, and family activities.
+            Volunteer roles available for setup, info tables, and community support.
+          </p>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <a class="btn primary" href="#">Volunteer</a>
+            <a class="btn outline" href="#">Learn more</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section id="resources">
+    <div class="container">
+      <div class="sectionTitle">
+        <h2>Resources</h2>
+        <p></p>
+      </div>
+
+      <div class="grid4">
+        <a class="card" href="#"><div class="icon">🏠</div><h3>Housing & tenants</h3><p>Guides, meetings, and local support options.</p></a>
+        <a class="card" href="#"><div class="icon">🤝</div><h3>Mutual aid</h3><p>Immediate help, donation links, and community care.</p></a>
+        <a class="card" href="#"><div class="icon">💼</div><h3>Business support</h3><p>Training, grants, and neighborhood promotion.</p></a>
+        <a class="card" href="#"><div class="icon">🗳️</div><h3>Advocacy</h3><p>Neighborhood priorities and how to participate.</p></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Donate -->
+  <section id="donate">
+    <div class="container">
+      <div class="panel">
+        <div class="panelHead">
+          <b>Support NENO</b>
+          <span class="meta"></span>
+        </div>
+        <div class="panelBody" style="padding-top:18px;">
+          <div class="twoCol" style="grid-template-columns:1fr 1fr;">
+            <div>
+              <p style="margin:0 0 10px; color:var(--muted);">
+               
+              </p>
+              <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                <a class="btn gold" href="#">Donate now</a>
+                <a class="btn outline" href="#">Become a monthly supporter</a>
+              </div>
+            </div>
+            <div>
+              <p style="margin:0 0 10px; color:var(--muted);">
+                Want to sponsor an event or partner with NENO?
+              </p>
+              <a class="btn primary" href="#contact">Contact us</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="sectionTitle">
+        <h2>Contact</h2>
+        <p></p>
+      </div>
+
+      <div class="panel">
+        <div class="panelBody" style="padding-top:18px;">
+          <form onsubmit="event.preventDefault(); alert('Form demo only — connect to your backend/email form.');">
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+              <label>
+                <div style="font-weight:900; margin-bottom:6px;">Name</div>
+                <input required style="width:100%; padding:12px; border-radius:12px; border:1px solid var(--line);" />
+              </label>
+              <label>
+                <div style="font-weight:900; margin-bottom:6px;">Email</div>
+                <input required type="email" style="width:100%; padding:12px; border-radius:12px; border:1px solid var(--line);" />
+              </label>
+            </div>
+
+            <label style="display:block; margin-top:12px;">
+              <div style="font-weight:900; margin-bottom:6px;">Message</div>
+              <textarea required rows="5" style="width:100%; padding:12px; border-radius:12px; border:1px solid var(--line);"></textarea>
+            </label>
+
+            <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap;">
+              <button class="btn primary" type="submit">Send message</button>
+              <a class="btn outline" href="mailto:ed@nenostpaul.org">Email directly</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footTop">
+      <div class="container">
+        <div class="footGrid">
+          <div>
+            <h4>NENO</h4>
+            <p>North End Neighborhood Organization<br/>Community • Advocacy • Resources</p>
+            <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap;">
+              <a class="btn gold" href="#donate">Donate</a>
+              <a class="btn outline" href="#get-involved" style="border-color:rgba(255,255,255,.18); background:transparent; color:#fff;">Get involved</a>
+            </div>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <p><a href="#news">News</a></p>
+            <p><a href="#events">Events</a></p>
+            <p><a href="#resources">Resources</a></p>
+            <p><a href="#about">About</a></p>
+          </div>
+          <div>
+            <h4>Contact</h4>
+            <p><a href="mailto:ed@nenostpaul.org">ed@nenostpaul.org</a></p>
+            <p><a href="tel:+16514884485">651-488-4485</a></p>
+            <p>Saint Paul, MN</p>
+          </div>
+          <div>
+            <h4>Legal</h4>
+            <p><a href="#">Accessibility</a></p>
+            <p><a href="#">Privacy</a></p>
+            <p><a href="#">Terms</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footBottom">
+      <div class="container" style="display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap;">
+        <span>© <span id="year"></span> North End Neighborhood Organization</span>
+        <span>Built with community in mind</span>
+      </div>
+    </div>
+  </footer>
+
+
+
+<script src="assest/javascript/app.js" defer></script>
+
+</body>
+</html>
